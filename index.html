@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ozer Games</title>
+<meta name="description" content="Ozer Games — calm puzzle games from a young solo developer in Türkiye.">
+<meta name="robots" content="noindex">
+<style>
+  :root{--bg:#14122B;--bg2:#1E1A40;--card:#221d4a;--txt:#F3F0FF;--muted:#B9B3DD;--acc:#9EF0FF;--gold:#FFD86B;--mint:#4EE6B0}
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.55 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+  body{min-height:100vh;background:radial-gradient(120% 80% at 50% 0%,#2a2160 0%,var(--bg) 60%)}
+  main{max-width:520px;margin:0 auto;padding:calc(28px + env(safe-area-inset-top)) 18px calc(40px + env(safe-area-inset-bottom))}
+  .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+  .brand{font-weight:700;letter-spacing:.5px;color:var(--muted);font-size:14px}
+  .lang{background:none;border:1px solid #4b4390;color:var(--muted);border-radius:999px;padding:4px 12px;font:inherit;font-size:13px;cursor:pointer}
+  .glow{display:block;margin:18px auto 6px;width:100%;max-width:300px;height:110px}
+  .glow path{fill:none;stroke-linecap:round}
+  .glow .p1{stroke:#9EF0FF;stroke-width:6;filter:drop-shadow(0 0 8px #9EF0FF);stroke-dasharray:420;stroke-dashoffset:420;animation:draw 2.2s ease-out .2s forwards}
+  .glow .p2{stroke:#FFD86B;stroke-width:6;filter:drop-shadow(0 0 8px #FFD86B);stroke-dasharray:300;stroke-dashoffset:300;animation:draw 2s ease-out .9s forwards}
+  @keyframes draw{to{stroke-dashoffset:0}}
+  @media (prefers-reduced-motion:reduce){.glow path{animation:none;stroke-dashoffset:0}}
+  h1{font-size:26px;line-height:1.25;margin:10px 0 10px;text-align:center;text-shadow:0 0 18px rgba(180,140,255,.45)}
+  p.lead{color:var(--muted);text-align:center;margin:0 0 22px}
+  .card{background:linear-gradient(180deg,var(--card),var(--bg2));border:1px solid #3d3580;border-radius:20px;padding:18px;box-shadow:0 10px 40px rgba(0,0,0,.35)}
+  .game{display:flex;gap:14px;align-items:center}
+  .game img{width:72px;height:72px;border-radius:18px;flex:none;box-shadow:0 0 18px rgba(158,240,255,.35)}
+  .game h2{font-size:18px;margin:0 0 2px}
+  .game .sub{color:var(--muted);font-size:14px;margin:0}
+  .btns{display:grid;gap:10px;margin-top:16px}
+  .btn{display:flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;color:var(--txt);font-weight:700;border-radius:14px;padding:14px;border:2px solid #4b4390;background:#1b1740;font-size:16px}
+  .btn.main{border-color:var(--mint);box-shadow:0 0 16px rgba(78,230,176,.25)}
+  .btn.off{opacity:.55;pointer-events:none}
+  .btn small{font-weight:400;color:var(--muted);font-size:12px}
+  .btn svg{width:20px;height:20px;flex:none}
+  .thanks{text-align:center;color:var(--gold);margin:26px 0 6px;font-weight:600}
+  footer{text-align:center;color:#7f78b3;font-size:12px;margin-top:22px}
+  footer a{color:#9a93cc}
+</style>
+</head>
+<body>
+<main>
+  <div class="top"><span class="brand">OZER GAMES</span><button class="lang" id="lang" type="button">EN</button></div>
+  <svg class="glow" viewBox="0 0 300 110" aria-hidden="true">
+    <path class="p1" d="M20 80 H90 V30 H170 V70 H230"/>
+    <path class="p2" d="M120 95 H200 V45 H280"/>
+  </svg>
+  <h1 data-t="h">Özenle yapılmış, huzurlu bir ışık bulmacası.</h1>
+  <p class="lead" data-t="p">Merhaba! Türkiye'den, sakin bulmaca oyunları yapan tek kişilik genç bir oyun stüdyosuyum. Glowlane süre baskısı olmayan, internetsiz de oynanan bir bulmaca. Her indirme ve her dürüst yorum, bağımsız bir stüdyonun büyümesine gerçekten yardımcı oluyor.</p>
+  <section class="card">
+    <div class="game">
+      <img src="img/glowlane-256.png" alt="Glowlane">
+      <div><h2>Glowlane</h2><p class="sub" data-t="g">Işıktan yolları doğru sırayla kaydır, şekilli tahtaları aydınlat. Ücretsiz.</p></div>
+    </div>
+    <div class="btns">
+      <a class="btn" id="gp" href="https://play.google.com/store/apps/details?id=com.ozergames.glowlane" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3.5v17a.5.5 0 0 0 .76.43L19.5 12 4.76 3.07A.5.5 0 0 0 4 3.5z"/></svg>
+        <span>Google Play</span>
+      </a>
+      <a class="btn" id="as" href="https://apps.apple.com/app/id6840899158" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.2-2.8.8-3.5.8-.7 0-1.8-.8-3-.8-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.6 1.3-2.7-.1 0-2.5-1-2.5-3.6zM14.1 5.8c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1 .1 2.1-.5 2.7-1.3z"/></svg>
+        <span>App Store <small id="soon"></small></span>
+      </a>
+    </div>
+  </section>
+  <p class="thanks" data-t="t">Uğradığın ve oyunuma bir şans verdiğin için teşekkür ederim!</p>
+  <footer>© 2026 Ozer Games · <a href="https://ensozrr.github.io/glowlane-privacy/" data-t="pv">Gizlilik</a></footer>
+</main>
+<script>
+  // App Store sürümü onaylanınca true yap (o zamana kadar düğme "yakında" görünür)
+  var APPSTORE_LIVE = true;
+  var T = {
+    tr: { h: "Özenle yapılmış, huzurlu bir ışık bulmacası.",
+          p: "Merhaba! Türkiye'den, sakin bulmaca oyunları yapan tek kişilik genç bir oyun stüdyosuyum. Glowlane süre baskısı olmayan, internetsiz de oynanan bir bulmaca. Her indirme ve her dürüst yorum, bağımsız bir stüdyonun büyümesine gerçekten yardımcı oluyor.",
+          g: "Işıktan yolları doğru sırayla kaydır, şekilli tahtaları aydınlat. Ücretsiz.",
+          t: "Uğradığın ve oyunuma bir şans verdiğin için teşekkür ederim!", pv: "Gizlilik", soon: "(yakında)", btn: "EN" },
+    en: { h: "A calm light puzzle, made with care.",
+          p: "Hi! I'm a young solo game studio from Türkiye making calm puzzle games. Glowlane is a puzzle with no timer that also plays offline. Every download and every honest review truly helps an independent studio grow.",
+          g: "Slide glowing paths off the board in the right order and light up shaped boards. Free.",
+          t: "Thank you for stopping by and giving my game a try!", pv: "Privacy", soon: "(coming soon)", btn: "TR" }
+  };
+  var cur = (navigator.language || "en").toLowerCase().indexOf("tr") === 0 ? "tr" : "en";
+  function apply(l) {
+    cur = l; document.documentElement.lang = l;
+    document.querySelectorAll("[data-t]").forEach(function (e) { e.textContent = T[l][e.getAttribute("data-t")]; });
+    document.getElementById("lang").textContent = T[l].btn;
+    document.getElementById("soon").textContent = APPSTORE_LIVE ? "" : T[l].soon;
+  }
+  document.getElementById("lang").onclick = function () { apply(cur === "tr" ? "en" : "tr"); };
+  if (!APPSTORE_LIVE) document.getElementById("as").classList.add("off");
+  var ua = navigator.userAgent || "";
+  if (/iPhone|iPad|iPod/.test(ua) && APPSTORE_LIVE) document.getElementById("as").classList.add("main");
+  else document.getElementById("gp").classList.add("main");
+  apply(cur);
+</script>
+</body>
+</html>
