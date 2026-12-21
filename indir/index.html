@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glowlane: Light Path Puzzle</title>
+<meta name="description" content="Glowlane: Light Path Puzzle - free on the App Store and Google Play.">
+<style>
+  html,body{margin:0;height:100%;background:#120a2a;color:#fff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  body{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:24px;text-align:center;
+       background:radial-gradient(circle at 50% 30%,#3a1d7a 0,#120a2a 70%)}
+  img{width:128px;height:128px;border-radius:28px;box-shadow:0 0 40px #7c4dff88}
+  h1{margin:0;font-size:28px}
+  p{margin:0;opacity:.85;max-width:320px}
+  a.btn{display:block;min-width:240px;padding:14px 22px;border-radius:14px;background:#fff;color:#120a2a;font-weight:700;text-decoration:none}
+  a.btn.main{background:#ffd86b}
+</style>
+</head>
+<body>
+  <img src="glowlane-256.png" alt="Glowlane" width="128" height="128">
+  <h1>Glowlane</h1>
+  <p id="t">Free on the App Store and Google Play.</p>
+  <a class="btn" id="as" href="https://apps.apple.com/app/id6840899158" rel="noopener">App Store</a>
+  <a class="btn" id="gp" href="https://play.google.com/store/apps/details?id=com.ozergames.glowlane" rel="noopener">Google Play</a>
+<script>
+(function () {
+  var ua = navigator.userAgent || "";
+  var lang = (navigator.language || "en").toLowerCase();
+  if (lang.indexOf("tr") === 0) document.getElementById("t").textContent = "App Store ve Google Play'de ücretsiz.";
+  // iPadOS 13+ iPad "Macintosh" gibi görünür; dokunmatik ekran varsa iOS say.
+  var ios = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  var android = /Android/i.test(ua);
+  if (ios) { document.getElementById("as").classList.add("main"); window.location.replace(document.getElementById("as").href); }
+  else if (android) { document.getElementById("gp").classList.add("main"); window.location.replace(document.getElementById("gp").href); }
+})();
+</script>
+</body>
+</html>
